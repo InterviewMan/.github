@@ -4,4 +4,4 @@ AI interview assistant for macOS, Windows, iOS, Android and the web. It transcri
 
 - Website: https://interviewman.com
 - Download: https://interviewman.com/download
-- What's new in each release: InterviewMan/updates
+- What's new in each release: https://github.com/InterviewMan/updates
